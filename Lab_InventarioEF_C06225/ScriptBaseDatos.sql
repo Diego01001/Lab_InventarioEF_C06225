@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS Productos (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Nombre TEXT NOT NULL,
+    Precio REAL NOT NULL,
+    Categoria TEXT NOT NULL,
+    Activo INTEGER NOT NULL,
+    FechaIngreso TEXT NOT NULL
+);
